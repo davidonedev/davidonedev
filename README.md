@@ -27,9 +27,9 @@ Comecei minha trajetória em tecnologia em 2024, como estagiário na Bosch Brasi
 
 | Projeto | Objetivo | Stack |
 | --- | --- | --- |
-| [Nimbo](https://github.com/davidonedev/Nimbo) | Sistema de agendamento para comércios locais. Em fase de testes com o cliente. | React, TypeScript, Spring Boot |
-| [Ecommerce Shop](https://github.com/davidonedev/ecommerce-shop) | Loja virtual para venda de produtos físicos personalizados, com pagamento digital. Em desenvolvimento. | React, TypeScript, Vitest |
-| [Portfólio](https://personal-portfolio-khaki-iota.vercel.app/) | Apresentação das minhas habilidades e dos meus projetos pessoais. | Next.js, TypeScript |
+| [Nimbo](https://github.com/davidonedev/Nimbo) | Sistema de agendamento para comércios locais. Em fase de testes com o cliente. | React, TypeScript, Java, Spring Boot, Docker, Linux, Supabase, PostgreSQL |
+| [Ecommerce Shop](https://github.com/davidonedev/ecommerce-shop) | Loja virtual para venda de produtos físicos personalizados, com pagamento digital. Em desenvolvimento. | React, TypeScript, Java, SpringBoot, Docker, Linux, Supabase, PostgreSQL |
+| [Portfólio](https://personal-portfolio-khaki-iota.vercel.app/) | Apresentação das minhas habilidades e dos meus projetos pessoais. | React, TypeScript |
 
 ## Contato
 - [Website — Portfólio](https://personal-portfolio-khaki-iota.vercel.app/)
