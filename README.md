@@ -1,132 +1,38 @@
-# Olá 👋, eu sou o David Alves
+# David Alves | Software Developer
 
-🚀 **Desenvolvedor de Software | React • TypeScript • APIs REST • Azure DevOps • UI/UX • IA**  
-🇧🇷 Brasil | ♿ PcD | 💼 Desenvolvedor de Software na Bosch Brasil
+Integro design de produto e desenvolvimento de software para transformar as necessidades dos usuários em soluções digitais, do protótipo à entrega. Uso inteligência artificial para criar ideias, automatizar tarefas, entregar projetos com qualidade e aumentar a produtividade.
 
-Desenvolvo **aplicações web e soluções corporativas** com foco em **experiência do usuário, código limpo e software de fácil manutenção**.
+### Sobre mim
 
-### 💻 O que eu faço
-- Projeto, desenvolvo e testo componentes com **React e TypeScript**, usando testes unitários com **Vitest** e **Testing Library**
-- Integro aplicações front-end a **APIs REST** documentadas no **Swagger/OpenAPI**
-- Construí uma **biblioteca de componentes reutilizáveis** alinhada a um **Design System** corporativo
-- Contribuo para **pipelines de CI/CD no Azure DevOps** (builds, validações e deploys), com análise de qualidade de código no **SonarQube**
-- Transformo protótipos e jornadas do usuário do **Figma** em interfaces funcionais
-- Desenvolvo **automações e POCs com IA** para reduzir tarefas manuais e validar novas ideias
+Comecei minha trajetória em tecnologia em 2024, como estagiário na Bosch Brasil, onde trabalhei com design de produtos digitais e desenvolvimento de sistemas. Após o estágio, fui selecionado para iniciar um projeto de pesquisa e inovação voltado ao desenvolvimento de sistemas com inteligência artificial. Com o tempo, passei a desenvolver sistemas e produtos digitais de ponta a ponta, da concepção à entrega.
 
-### 🔧 Back-end e DevOps
-Também atuo no back-end, desenvolvendo aplicações de ponta a ponta com **APIs REST, PostgreSQL, Docker e Linux (Ubuntu)**, e sigo evoluindo como **desenvolvedor full stack**.
+### Atualmente
 
-### 🤖 Estudando atualmente
-**AI Engineering, Engenharia de Prompt e aplicações com IA**, explorando como a IA pode melhorar produtos, fluxos de desenvolvimento e a forma como construímos software.
+- Atualmente, atuo como desenvolvedor de software em conjunto com as equipes de design, produto e negócio, desde a definição dos requisitos até o deploy.
+- Desenvolvo projetos com React, Next.js, Java, Spring Boot, JavaScript, TypeScript e Tailwind CSS.
+- Desenvolvo APIs, realizo testes com o Swagger e utilizo essas APIs nos projetos para integrar sistemas.
+- Construo projetos de ponta a ponta, aplicando boas práticas de lógica de programação e arquitetura de software. Utilizo inteligência artificial para ganhar produtividade e melhorar a qualidade das entregas.
 
----
+### Tecnologias
 
-## 🌐 Connect with me
+- **Front-end:** React, TypeScript, JavaScript, Tailwind CSS.
+- **UI/UX:** Figma, Photoshop, prototipação, design centrado no usuário.
+- **Back-end:** Java, Spring Boot, APIs REST.
+- **Banco de dados:** PostgreSQL, DBeaver.
+- **DevOps:** Docker, Azure DevOps CI/CD, Git, Linux (Ubuntu).
+- **Métodos ágeis:** Scrum e Kanban.
+- **Inteligência Artificial:** LLMs, IA Generativa, Prompt Engineering, AI Engineering.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/david-alvesads/">
-    <img src="https://img.shields.io/badge/LinkedIn-David_Alves-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+### Projetos em destaque
 
-  <a href="mailto:david.amc18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+| Projeto | Objetivo | Stack |
+| --- | --- | --- |
+| [Nimbo](https://github.com/davidonedev/Nimbo) | Sistema de agendamento para comércios locais. Em fase de testes com o cliente. | React, TypeScript, Spring Boot |
+| [Ecommerce Shop](https://github.com/davidonedev/ecommerce-shop) | Loja virtual para venda de produtos físicos personalizados, com pagamento digital. Em desenvolvimento. | React, TypeScript, Vitest |
+| [Portfólio](https://personal-portfolio-khaki-iota.vercel.app/) | Apresentação das minhas habilidades e dos meus projetos pessoais. | Next.js, TypeScript |
 
-  <a href="https://github.com/davidonedev">
-   <img src="https://img.shields.io/badge/GitHub-DAVIDONEDEV-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## Contato
+- [Website — Portfólio](https://personal-portfolio-khaki-iota.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/david-alvesads/)
+- [Instagram](https://www.instagram.com/deivaow/)
 
----
-
-## 🧠 What I do
-
-* 💻 Systems Development & Digital Solutions
-* ⚡ Web Performance & Optimization
-* 🧩 Component Architecture & Design Systems
-* 🔐 Authentication & API Integration
-* 🤖 AI-Assisted Development
-* 🛠️ Business Requirements & Software Solutions
-* 📊 Dashboards & Enterprise Applications
-* 🚀 PoCs, Product Discovery & UX Collaboration
-
----
-
-## 🛠️ Stack
-
-### Front-end
-
-![JavaScript](https://img.shields.io/badge/JavaScript-FFD43B?style=for-the-badge&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![i18next](https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white)
-
-### Back-end e dados
-
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=000)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white)
-![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia&logoColor=white)
-
-### Testes e qualidade
-
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-
-### DevOps e ferramentas
-
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Azure Pipelines](https://img.shields.io/badge/Azure_Pipelines-2560E0?style=for-the-badge&logo=azurepipelines&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=000)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-### UI/UX
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Design System](https://img.shields.io/badge/Design_System-6C5CE7?style=for-the-badge)
-
-### IA e automação
-
-![Generative AI](https://img.shields.io/badge/IA_Generativa-FF6F00?style=for-the-badge)
-![AI Automation](https://img.shields.io/badge/Automações_e_POCs_com_IA-412991?style=for-the-badge)
-![AI Assisted Development](https://img.shields.io/badge/Desenvolvimento_assistido_por_IA-412991?style=for-the-badge)
-
-### Metodologias
-
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white)
-![Kanban](https://img.shields.io/badge/Kanban-0079BF?style=for-the-badge&logo=trello&logoColor=white)
-
-### Estudando atualmente
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![AI Engineering](https://img.shields.io/badge/AI_Engineering-412991?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-000000?style=for-the-badge)
-
----
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=davidonedev&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=davidonedev&theme=tokyonight" />
-</p>
-
-
----
-
-🤝 Always open to collaborations, partnerships, and cool ideas
